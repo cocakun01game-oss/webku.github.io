@@ -1,0 +1,674 @@
+
+/* ========================================
+   LENTERAKU - HALAMAN KEHADIRAN ADMIN
+   ======================================== */
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6f9;
+    color: #26364a;
+    font-size: 14px;
+}
+
+/* ========================================
+   LAYOUT UTAMA
+   ======================================== */
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* ========================================
+   SIDEBAR
+   ======================================== */
+
+.sidebar {
+    width: 265px;
+    min-width: 265px;
+    min-height: 100vh;
+    background: #183653;
+    color: #ffffff;
+    padding: 28px 19px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* BRAND */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 5px 30px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.brand .logo {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    border: 1.5px solid #d5bd91;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #e5cfaa;
+    font-family: Georgia, serif;
+    font-size: 27px;
+}
+
+.brand h2 {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    letter-spacing: 1.5px;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.brand p {
+    font-size: 8px;
+    letter-spacing: 1.1px;
+    color: #c4ced8;
+    margin-top: 5px;
+}
+
+/* LABEL SIDEBAR */
+.sidebar-label {
+    font-size: 10px;
+    color: #aebdca;
+    letter-spacing: 1.5px;
+    margin: 30px 10px 13px;
+    font-weight: 600;
+}
+
+/* MENU */
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.menu-link {
+    display: flex;
+    align-items: center;
+    padding: 12px 13px;
+    border-radius: 6px;
+    color: #dce4eb;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.2s ease;
+}
+
+.menu-link:hover {
+    background: #294b69;
+    color: #e5cfaa;
+}
+
+.menu-link.active {
+    background: #294b69;
+    color: #e5cfaa;
+    border-left: 3px solid #d5bd91;
+    padding-left: 10px;
+    font-weight: 600;
+}
+
+/* BAGIAN BAWAH SIDEBAR */
+.sidebar-bottom {
+    margin-top: auto;
+    padding-top: 25px;
+}
+
+.logout-link {
+    display: block;
+    padding: 12px 13px;
+    border-radius: 6px;
+    color: #e4d6d6;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.2s ease;
+}
+
+.logout-link:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+}
+
+/* ========================================
+   KONTEN UTAMA
+   ======================================== */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 30px 38px;
+}
+
+/* TOPBAR */
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #e3e8ee;
+    margin-bottom: 30px;
+}
+
+.topbar h2 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    color: #183653;
+    font-weight: 600;
+}
+
+.topbar p {
+    color: #8995a3;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* PROFIL ADMIN */
+.admin-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.profile-avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #e9dfcf;
+    color: #183653;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+/* ========================================
+   JUDUL HALAMAN
+   ======================================== */
+
+.page-heading {
+    margin-bottom: 25px;
+}
+
+.eyebrow {
+    color: #a88b5c;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    margin-bottom: 9px;
+}
+
+.page-heading h1 {
+    font-family: Georgia, serif;
+    color: #183653;
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.page-heading p {
+    color: #7c8997;
+    font-size: 13px;
+    line-height: 1.7;
+    max-width: 650px;
+}
+
+/* ========================================
+   NOTIFIKASI
+   ======================================== */
+
+.message {
+    padding: 13px 16px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+.message.success {
+    background: #edf7f0;
+    color: #34734a;
+    border: 1px solid #cfe7d5;
+}
+
+.message.error {
+    background: #fff1f0;
+    color: #a94442;
+    border: 1px solid #f0d0ce;
+}
+
+/* ========================================
+   RINGKASAN KEHADIRAN
+   ======================================== */
+
+.schedule-summary {
+    background: #ffffff;
+    border: 1px solid #e8edf2;
+    border-radius: 9px;
+    padding: 20px 23px;
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    margin-bottom: 28px;
+    box-shadow: 0 3px 12px rgba(25, 48, 70, 0.035);
+}
+
+.summary-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    border-radius: 8px;
+    background: #f5efe4;
+    color: #9c8053;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+}
+
+.summary-info p {
+    color: #8793a0;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.summary-info h3 {
+    color: #183653;
+    font-size: 23px;
+    font-family: Georgia, serif;
+}
+
+/* ========================================
+   FORM INPUT KEHADIRAN
+   ======================================== */
+
+.form-card {
+    background: #ffffff;
+    border: 1px solid #e8edf2;
+    border-radius: 9px;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 3px 12px rgba(25, 48, 70, 0.035);
+}
+
+.form-heading {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    color: #183653;
+    margin-bottom: 8px;
+}
+
+.form-description {
+    color: #8793a0;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-bottom: 23px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    color: #34475a;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1px solid #dce3ea;
+    border-radius: 6px;
+    outline: none;
+    background: #ffffff;
+    color: #26364a;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 13px;
+    transition: 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #8ca4b9;
+    box-shadow: 0 0 0 3px rgba(24, 54, 83, 0.07);
+}
+
+.form-group textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+/* TOMBOL SIMPAN */
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 22px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 6px;
+    background: #183653;
+    color: #ffffff;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.btn-primary:hover {
+    background: #294b69;
+    transform: translateY(-1px);
+}
+
+/* ========================================
+   TABEL DATA KEHADIRAN
+   ======================================== */
+
+.table-card {
+    background: #ffffff;
+    border: 1px solid #e8edf2;
+    border-radius: 9px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(25, 48, 70, 0.035);
+}
+
+.table-heading {
+    padding: 21px 23px;
+    border-bottom: 1px solid #edf0f3;
+}
+
+.table-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    color: #183653;
+    margin-bottom: 5px;
+}
+
+.table-heading p {
+    color: #8793a0;
+    font-size: 12px;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.table-wrapper table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+}
+
+.table-wrapper th {
+    background: #f7f8fa;
+    color: #536476;
+    font-size: 11px;
+    font-weight: 700;
+    text-align: left;
+    padding: 15px 18px;
+    white-space: nowrap;
+}
+
+.table-wrapper td {
+    padding: 15px 18px;
+    border-bottom: 1px solid #edf0f3;
+    color: #526273;
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+.table-wrapper tbody tr:hover {
+    background: #fbfcfd;
+}
+
+.table-wrapper tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* NAMA SISWA */
+.student-name {
+    color: #26364a;
+    font-weight: 600;
+}
+
+/* ========================================
+   STATUS KEHADIRAN
+   ======================================== */
+
+.status {
+    display: inline-block;
+    padding: 5px 11px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.status.hadir {
+    background: #eaf5ed;
+    color: #3b7950;
+}
+
+.status.izin {
+    background: #fff5e5;
+    color: #a57932;
+}
+
+.status.sakit {
+    background: #edf3fa;
+    color: #426b91;
+}
+
+.status.alpha {
+    background: #fbeceb;
+    color: #ad5550;
+}
+
+/* ========================================
+   TOMBOL HAPUS
+   ======================================== */
+
+.btn-delete {
+    padding: 7px 12px;
+    border: 1px solid #f0d6d4;
+    border-radius: 5px;
+    background: #fff2f1;
+    color: #b45c57;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.btn-delete:hover {
+    background: #f8dfdd;
+}
+
+/* ========================================
+   DATA KOSONG
+   ======================================== */
+
+.empty-table {
+    text-align: center;
+    padding: 45px 20px;
+    color: #9aa5b1;
+}
+
+.empty-table .empty-icon {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.empty-table h3 {
+    font-family: Georgia, serif;
+    color: #183653;
+    font-size: 18px;
+    margin-bottom: 7px;
+}
+
+.empty-table p {
+    color: #8995a3;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* ========================================
+   FOOTER
+   ======================================== */
+
+.dashboard-footer {
+    margin-top: 35px;
+    padding: 18px 0 5px;
+    border-top: 1px solid #e3e8ee;
+    text-align: center;
+    color: #9aa5b1;
+    font-size: 11px;
+}
+
+/* ========================================
+   RESPONSIVE TABLET
+   ======================================== */
+
+@media screen and (max-width: 1000px) {
+    .sidebar {
+        width: 230px;
+        min-width: 230px;
+    }
+
+    .main-content {
+        padding: 27px 25px;
+    }
+
+    .page-heading h1 {
+        font-size: 27px;
+    }
+}
+
+/* ========================================
+   RESPONSIVE MOBILE
+   ======================================== */
+
+@media screen and (max-width: 700px) {
+    .dashboard-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 100%;
+        min-height: auto;
+        padding: 18px 16px;
+    }
+
+    .brand {
+        padding-bottom: 17px;
+    }
+
+    .sidebar-label {
+        margin: 18px 5px 10px;
+    }
+
+    .sidebar-menu {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    .menu-link {
+        padding: 9px 11px;
+        font-size: 11px;
+    }
+
+    .menu-link.active {
+        padding-left: 8px;
+    }
+
+    .sidebar-bottom {
+        display: none;
+    }
+
+    .main-content {
+        padding: 23px 16px;
+    }
+
+    .topbar {
+        margin-bottom: 24px;
+    }
+
+    .page-heading h1 {
+        font-size: 25px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .form-group.full-width {
+        grid-column: auto;
+    }
+
+    .form-card {
+        padding: 20px 16px;
+    }
+
+    .schedule-summary {
+        padding: 17px;
+    }
+}
+
+/* ========================================
+   RESPONSIVE HP KECIL
+   ======================================== */
+
+@media screen and (max-width: 480px) {
+    .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 13px;
+    }
+
+    .page-heading h1 {
+        font-size: 23px;
+    }
+
+    .btn-primary {
+        width: 100%;
+    }
+
+    .table-heading {
+        padding: 18px 16px;
+    }
+}

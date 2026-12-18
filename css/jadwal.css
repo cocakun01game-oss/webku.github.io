@@ -1,0 +1,774 @@
+
+/* =========================================
+   RESET DAN PENGATURAN DASAR
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6f9;
+    color: #26364a;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+
+/* =========================================
+   LAYOUT DASHBOARD
+========================================= */
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.sidebar {
+    width: 265px;
+    min-width: 265px;
+    min-height: 100vh;
+    padding: 28px 19px;
+    background: #183653;
+    color: #ffffff;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* =========================================
+   BRAND DAN LOGO LENTERAKU
+========================================= */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 4px;
+    margin-bottom: 38px;
+}
+
+/* Kotak logo huruf L */
+.brand .logo {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #d5bd91;
+    border-radius: 5px;
+
+    background: transparent;
+    color: #d5bd91;
+
+    font-family: Georgia, serif;
+    font-size: 29px;
+    font-weight: 600;
+    line-height: 1;
+}
+
+/* Tulisan brand */
+.brand > div:last-child {
+    min-width: 0;
+}
+
+.brand h2 {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    line-height: 1.4;
+    color: #ffffff;
+    margin-bottom: 4px;
+}
+
+.brand p {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 7px;
+    font-weight: 500;
+    letter-spacing: 0.7px;
+    line-height: 1.4;
+    color: #d5bd91;
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   LABEL MENU
+========================================= */
+
+.sidebar-label {
+    margin: 0 0 13px 10px;
+
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: #9eafbd;
+}
+
+
+/* =========================================
+   MENU SIDEBAR
+========================================= */
+
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.menu-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 12px 13px;
+
+    border-left: 3px solid transparent;
+    border-radius: 4px;
+
+    color: #dce4eb;
+    font-size: 13px;
+    font-weight: 500;
+
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.menu-link span {
+    width: 18px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+}
+
+.menu-link:hover {
+    background: #294b69;
+    color: #ffffff;
+}
+
+.menu-link.active {
+    background: #294b69;
+    color: #e5cfaa;
+    border-left-color: #d5bd91;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   BAGIAN BAWAH SIDEBAR
+========================================= */
+
+.sidebar-bottom {
+    margin-top: auto;
+    padding-top: 22px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.logout-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 11px 13px;
+
+    color: #e0c3b9;
+    font-size: 13px;
+    border-radius: 4px;
+
+    transition: 0.2s ease;
+}
+
+.logout-link:hover {
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+}
+
+
+/* =========================================
+   KONTEN UTAMA
+========================================= */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 30px 38px;
+}
+
+
+/* =========================================
+   TOPBAR
+========================================= */
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e4e8ed;
+}
+
+.topbar h2 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: 600;
+    color: #183653;
+    margin-bottom: 5px;
+}
+
+.topbar p {
+    font-size: 12px;
+    color: #8995a3;
+}
+
+
+/* =========================================
+   PROFIL ADMIN
+========================================= */
+
+.admin-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.profile-avatar {
+    width: 39px;
+    height: 39px;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #e9dfce;
+    color: #183653;
+
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.admin-profile strong {
+    display: block;
+    color: #26364a;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.admin-profile span {
+    display: block;
+    margin-top: 3px;
+    color: #8995a3;
+    font-size: 11px;
+}
+
+
+/* =========================================
+   PENGANTAR HALAMAN
+========================================= */
+
+.page-intro {
+    margin: 34px 0 25px;
+}
+
+.welcome-label {
+    margin-bottom: 9px;
+
+    color: #b29462;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.page-intro h1 {
+    margin-bottom: 9px;
+
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: 600;
+    color: #183653;
+}
+
+.page-intro div > p:last-child {
+    max-width: 650px;
+
+    color: #7b8794;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   RINGKASAN JADWAL
+========================================= */
+
+.schedule-summary {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+
+    padding: 19px 22px;
+    margin-bottom: 30px;
+
+    background: #ffffff;
+    border: 1px solid #edf0f3;
+    border-radius: 7px;
+
+    box-shadow: 0 3px 12px rgba(25, 48, 70, 0.035);
+}
+
+.summary-icon {
+    width: 47px;
+    height: 47px;
+    min-width: 47px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 6px;
+    background: #f5f0e7;
+    color: #a88956;
+    font-size: 20px;
+}
+
+.schedule-summary p {
+    margin-bottom: 4px;
+    color: #8995a3;
+    font-size: 12px;
+}
+
+.schedule-summary h2 {
+    margin-bottom: 3px;
+    color: #183653;
+    font-family: Georgia, serif;
+    font-size: 23px;
+}
+
+.schedule-summary span {
+    color: #9aa4af;
+    font-size: 11px;
+}
+
+
+/* =========================================
+   BAGIAN DAFTAR DATA
+========================================= */
+
+.data-section {
+    width: 100%;
+}
+
+.data-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    margin-bottom: 17px;
+}
+
+.data-heading h2 {
+    color: #183653;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: 600;
+}
+
+.data-heading p {
+    margin-top: 5px;
+    color: #8995a3;
+    font-size: 12px;
+}
+
+
+/* =========================================
+   TOMBOL TAMBAH JADWAL
+========================================= */
+
+.btn-add {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 11px 17px;
+
+    background: #183653;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 5px;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    transition: 0.2s ease;
+}
+
+.btn-add span {
+    font-size: 17px;
+    line-height: 1;
+}
+
+.btn-add:hover {
+    background: #294b69;
+}
+
+
+/* =========================================
+   KARTU TABEL
+========================================= */
+
+.data-card {
+    width: 100%;
+    overflow: hidden;
+
+    background: #ffffff;
+    border: 1px solid #edf0f3;
+    border-radius: 7px;
+
+    box-shadow: 0 3px 12px rgba(25, 48, 70, 0.035);
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.data-table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+}
+
+.data-table thead {
+    background: #f7f8fa;
+}
+
+.data-table th {
+    padding: 15px 16px;
+
+    color: #637386;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    text-align: left;
+    white-space: nowrap;
+
+    border-bottom: 1px solid #e9edf1;
+}
+
+.data-table td {
+    padding: 16px;
+
+    color: #526174;
+    font-size: 12px;
+    line-height: 1.6;
+    vertical-align: middle;
+
+    border-bottom: 1px solid #edf0f3;
+}
+
+.data-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.data-table tbody tr:hover {
+    background: #fcfcfd;
+}
+
+
+/* =========================================
+   LABEL HARI
+========================================= */
+
+.day-label {
+    display: inline-block;
+
+    padding: 6px 11px;
+
+    background: #f5f0e7;
+    color: #9b7d4e;
+
+    border-radius: 4px;
+
+    font-size: 11px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   INFORMASI WAKTU
+========================================= */
+
+.schedule-time {
+    color: #183653;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.schedule-time span {
+    margin: 0 4px;
+    color: #a0aab5;
+    font-weight: 400;
+}
+
+
+/* =========================================
+   MATERI DAN KETERANGAN
+========================================= */
+
+.schedule-material {
+    color: #26364a;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.no-description {
+    color: #a0aab5;
+    font-style: italic;
+}
+
+
+/* =========================================
+   TOMBOL AKSI
+========================================= */
+
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.action-buttons form {
+    margin: 0;
+}
+
+.btn-edit,
+.btn-delete {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 7px 11px;
+
+    border: none;
+    border-radius: 4px;
+
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.btn-edit {
+    background: #edf3f8;
+    color: #426786;
+}
+
+.btn-edit:hover {
+    background: #dce8f1;
+}
+
+.btn-delete {
+    background: #fbefed;
+    color: #b66b60;
+}
+
+.btn-delete:hover {
+    background: #f5ddda;
+}
+
+
+/* =========================================
+   TAMPILAN DATA KOSONG
+========================================= */
+
+.empty-data {
+    padding: 55px 20px !important;
+    text-align: center;
+}
+
+.empty-icon {
+    width: 55px;
+    height: 55px;
+    margin: 0 auto 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    background: #f5f0e7;
+    color: #b29462;
+    font-size: 22px;
+}
+
+.empty-data h3 {
+    margin-bottom: 7px;
+
+    color: #183653;
+    font-family: Georgia, serif;
+    font-size: 18px;
+}
+
+.empty-data p {
+    color: #8995a3;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.dashboard-footer {
+    margin-top: 35px;
+    padding: 18px 0;
+
+    border-top: 1px solid #e4e8ed;
+
+    color: #9aa4af;
+    font-size: 11px;
+    text-align: center;
+}
+
+
+/* =========================================
+   RESPONSIVE TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+    .sidebar {
+        width: 230px;
+        min-width: 230px;
+    }
+
+    .brand {
+        gap: 9px;
+    }
+
+    .brand p {
+        font-size: 6.5px;
+    }
+
+    .main-content {
+        padding: 27px 25px;
+    }
+}
+
+
+/* =========================================
+   RESPONSIVE MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+    .dashboard-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 100%;
+        min-height: auto;
+        padding: 20px 16px;
+    }
+
+    .brand {
+        margin-bottom: 22px;
+    }
+
+    .sidebar-menu {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    .menu-link {
+        flex: 1 1 auto;
+        justify-content: center;
+        padding: 10px;
+        font-size: 11px;
+    }
+
+    .sidebar-label {
+        margin-left: 0;
+    }
+
+    .sidebar-bottom {
+        display: none;
+    }
+
+    .main-content {
+        padding: 22px 16px;
+    }
+
+    .page-intro {
+        margin: 27px 0 21px;
+    }
+
+    .page-intro h1 {
+        font-size: 25px;
+    }
+
+    .data-heading h2 {
+        font-size: 19px;
+    }
+}
+
+
+/* =========================================
+   RESPONSIVE HP KECIL
+========================================= */
+
+@media (max-width: 480px) {
+    .topbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .admin-profile {
+        align-self: flex-end;
+    }
+
+    .schedule-summary {
+        padding: 16px;
+    }
+
+    .data-heading {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn-add {
+        width: 100%;
+    }
+}

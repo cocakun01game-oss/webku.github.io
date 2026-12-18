@@ -1,0 +1,151 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6f9;
+    color: #26364a;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 430px;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.logo-icon {
+    width: 48px;
+    height: 48px;
+    background: #183653;
+    color: #d5bd91;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: bold;
+    border-radius: 7px;
+}
+
+.logo h2 {
+    font-size: 19px;
+    letter-spacing: 2px;
+    color: #183653;
+}
+
+.logo p {
+    font-size: 9px;
+    color: #8a929d;
+    letter-spacing: 1px;
+    margin-top: 4px;
+}
+
+.heading {
+    margin-bottom: 25px;
+}
+
+.heading h1 {
+    font-size: 25px;
+    color: #183653;
+    margin-bottom: 8px;
+}
+
+.heading p {
+    font-size: 13px;
+    color: #7b8490;
+}
+
+form label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin: 17px 0 7px;
+}
+
+form input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dce1e8;
+    border-radius: 6px;
+    outline: none;
+    font-size: 13px;
+}
+
+form input:focus {
+    border-color: #183653;
+}
+
+form button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 25px;
+    background: #183653;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #24558a;
+}
+
+.alert {
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.error {
+    background: #fdeaea;
+    color: #b42318;
+}
+
+.success {
+    background: #e7f5eb;
+    color: #24713b;
+}
+
+.footer-text {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 13px;
+    color: #7b8490;
+}
+
+.footer-text a {
+    color: #183653;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+@media (max-width: 480px) {
+    .login-box {
+        padding: 28px 22px;
+    }
+}

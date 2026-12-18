@@ -1,0 +1,148 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6f9;
+    color: #26364a;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 15px;
+}
+
+.form-box {
+    width: 100%;
+    max-width: 480px;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    border-top: 4px solid #183653;
+}
+
+.form-box h2 {
+    text-align: center;
+    color: #183653;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.form-box p {
+    text-align: center;
+    color: #7b8490;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #34465a;
+    margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1px solid #dce2e9;
+    border-radius: 5px;
+    font-size: 13px;
+    font-family: inherit;
+    outline: none;
+    background: #ffffff;
+    color: #26364a;
+    transition: 0.3s;
+}
+
+.form-group textarea {
+    height: 75px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #183653;
+    box-shadow: 0 0 0 2px rgba(24, 54, 83, 0.08);
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background: #183653;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 5px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #284d70;
+}
+
+.alert {
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.alert.error {
+    color: #a83232;
+    background: #fff0f0;
+    border: 1px solid #f2cccc;
+}
+
+.alert.success {
+    color: #287542;
+    background: #edf8f0;
+    border: 1px solid #cce8d2;
+}
+
+.back-login {
+    text-align: center;
+    margin-top: 22px;
+    font-size: 13px;
+    color: #7b8490;
+}
+
+.back-login a {
+    color: #183653;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.back-login a:hover {
+    color: #b59a6b;
+}
+
+@media (max-width: 500px) {
+    .form-box {
+        padding: 25px 20px;
+    }
+
+    .form-box h2 {
+        font-size: 22px;
+    }
+}

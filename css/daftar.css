@@ -1,0 +1,159 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6f9;
+    color: #26364a;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 15px;
+}
+
+.form-box {
+    width: 100%;
+    max-width: 520px;
+    background: #ffffff;
+    padding: 35px 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.logo-icon {
+    width: 48px;
+    height: 48px;
+    background: #183653;
+    color: #d5bd91;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: bold;
+    border-radius: 7px;
+}
+
+.logo h2 {
+    font-size: 19px;
+    letter-spacing: 2px;
+    color: #183653;
+}
+
+.logo p {
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: #8a929d;
+    margin-top: 4px;
+}
+
+.heading {
+    margin-bottom: 25px;
+}
+
+.heading h1 {
+    font-size: 24px;
+    color: #183653;
+    margin-bottom: 8px;
+}
+
+.heading p {
+    font-size: 13px;
+    color: #7b8490;
+}
+
+form label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 7px;
+    margin-top: 16px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px 13px;
+    border: 1px solid #dce1e8;
+    border-radius: 6px;
+    outline: none;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+form textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: #183653;
+}
+
+form button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 6px;
+    background: #183653;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #24558a;
+}
+
+.alert {
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+.error {
+    background: #fdeaea;
+    color: #b42318;
+}
+
+.footer-text {
+    text-align: center;
+    margin-top: 22px;
+    font-size: 13px;
+    color: #7b8490;
+}
+
+.footer-text a {
+    color: #183653;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+@media (max-width: 500px) {
+    .form-box {
+        padding: 25px 20px;
+    }
+
+    .heading h1 {
+        font-size: 21px;
+    }
+}

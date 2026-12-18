@@ -1,0 +1,507 @@
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6f9;
+    color: #26364a;
+}
+
+/* LAYOUT */
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 265px;
+    min-width: 265px;
+    background: #183653;
+    color: #fff;
+    padding: 28px 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 8px 30px;
+}
+
+.logo {
+    width: 43px;
+    height: 43px;
+    border: 1px solid #d5bd91;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #d5bd91;
+    font-family: Georgia, serif;
+    font-size: 27px;
+}
+
+.brand h2 {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    letter-spacing: 1.5px;
+}
+
+.brand p {
+    color: #c3cfda;
+    font-size: 9px;
+    letter-spacing: 1px;
+    margin-top: 5px;
+}
+
+.sidebar-label {
+    color: #aebdca;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    padding: 15px 10px;
+}
+
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.menu-link {
+    display: block;
+    text-decoration: none;
+    color: #e1e8ee;
+    padding: 13px 15px;
+    border-radius: 7px;
+    font-size: 13px;
+    transition: .2s;
+}
+
+.menu-link:hover,
+.menu-link.active {
+    background: #294b69;
+    color: #fff;
+}
+
+.menu-link.active {
+    border-left: 3px solid #d5bd91;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    padding-top: 25px;
+}
+
+.logout-link {
+    display: block;
+    text-decoration: none;
+    color: #f0d9d9;
+    padding: 12px 15px;
+    border-radius: 7px;
+    font-size: 13px;
+}
+
+.logout-link:hover {
+    background: #294b69;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 28px 35px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 27px;
+}
+
+.topbar-label,
+.section-label {
+    color: #9b835b;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.topbar h3 {
+    font-size: 19px;
+    margin-top: 5px;
+    color: #183653;
+}
+
+.account-label {
+    background: #fff;
+    border: 1px solid #e7eaf0;
+    border-radius: 7px;
+    padding: 11px 17px;
+    font-size: 12px;
+    color: #183653;
+}
+
+/* INTRO */
+.page-intro {
+    position: relative;
+    overflow: hidden;
+    background: #183653;
+    color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 22px;
+}
+
+.page-intro::after {
+    content: "";
+    position: absolute;
+    width: 190px;
+    height: 190px;
+    border: 1px solid rgba(213, 189, 145, .3);
+    border-radius: 50%;
+    right: -55px;
+    top: -75px;
+}
+
+.welcome-label {
+    color: #d5bd91;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.page-intro h1 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-weight: 500;
+    margin: 10px 0;
+}
+
+.page-intro p {
+    max-width: 600px;
+    color: #dce5ed;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* INFORMASI SISWA */
+.student-info-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: #fff;
+    padding: 20px 23px;
+    border-radius: 10px;
+    border: 1px solid #e8ebef;
+    margin-bottom: 20px;
+}
+
+.student-icon {
+    width: 48px;
+    height: 48px;
+    background: #f5efe4;
+    color: #9b835b;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, serif;
+    font-size: 23px;
+}
+
+.student-info span {
+    color: #9b835b;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+.student-info h2 {
+    color: #183653;
+    font-size: 17px;
+    margin-top: 5px;
+}
+
+.student-info p {
+    color: #7b8794;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* RINGKASAN */
+.schedule-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    border: 1px solid #e8ebef;
+    border-radius: 10px;
+    padding: 20px 23px;
+    margin-bottom: 25px;
+}
+
+.summary-label {
+    color: #9b835b;
+    font-size: 10px;
+    letter-spacing: 1.3px;
+    font-weight: 700;
+}
+
+.schedule-summary h2 {
+    color: #183653;
+    font-size: 25px;
+    margin: 5px 0;
+}
+
+.schedule-summary p {
+    color: #7b8794;
+    font-size: 12px;
+}
+
+.summary-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 9px;
+    background: #f5efe4;
+    color: #9b835b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Georgia, serif;
+    font-size: 24px;
+}
+
+/* BAGIAN JADWAL */
+.schedule-section {
+    background: #fff;
+    border: 1px solid #e8ebef;
+    border-radius: 11px;
+    padding: 25px;
+}
+
+.section-heading {
+    margin-bottom: 22px;
+}
+
+.section-heading h2 {
+    color: #183653;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: 500;
+    margin: 7px 0;
+}
+
+.section-heading p {
+    color: #7a8795;
+    font-size: 12px;
+}
+
+/* KARTU HARI */
+.schedule-list {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.day-card {
+    border: 1px solid #e8ebef;
+    border-radius: 9px;
+    overflow: hidden;
+}
+
+.day-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #f5f7f9;
+    padding: 14px 17px;
+}
+
+.day-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 7px;
+    background: #e9e1d3;
+    color: #8c744d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, serif;
+    font-size: 18px;
+}
+
+.day-heading h3 {
+    color: #183653;
+    font-size: 14px;
+}
+
+.day-heading span {
+    margin-left: auto;
+    color: #84909c;
+    font-size: 11px;
+}
+
+/* TABEL */
+.schedule-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+thead {
+    background: #fff;
+}
+
+th {
+    text-align: left;
+    padding: 13px 17px;
+    color: #758394;
+    font-size: 11px;
+    font-weight: 600;
+    border-bottom: 1px solid #edf0f3;
+}
+
+td {
+    padding: 15px 17px;
+    border-bottom: 1px solid #edf0f3;
+    color: #536273;
+    font-size: 12px;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+tbody tr:hover {
+    background: #fafbfd;
+}
+
+.schedule-time {
+    color: #183653;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.schedule-material {
+    color: #183653;
+    font-weight: 600;
+}
+
+.empty-schedule {
+    text-align: center;
+    padding: 55px 20px;
+    border: 1px dashed #dce2e8;
+    border-radius: 9px;
+}
+
+.empty-icon {
+    width: 55px;
+    height: 55px;
+    margin: 0 auto 15px;
+    background: #f5efe4;
+    color: #9b835b;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, serif;
+    font-size: 25px;
+}
+
+.empty-schedule h3 {
+    color: #183653;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.empty-schedule p {
+    color: #84909c;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.dashboard-footer {
+    text-align: center;
+    color: #9aa4af;
+    font-size: 11px;
+    padding: 25px 0 15px;
+}
+
+@media (max-width: 900px) {
+    .sidebar {
+        width: 220px;
+        min-width: 220px;
+    }
+
+    .main-content {
+        padding: 25px 20px;
+    }
+}
+
+@media (max-width: 650px) {
+    .dashboard-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 0;
+        padding: 18px;
+    }
+
+    .brand {
+        padding-bottom: 15px;
+    }
+
+    .sidebar-menu {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .sidebar-bottom {
+        margin-top: 10px;
+    }
+
+    .main-content {
+        padding: 20px 14px;
+    }
+
+    .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .page-intro {
+        padding: 23px;
+    }
+
+    .page-intro h1 {
+        font-size: 23px;
+    }
+
+    .schedule-section {
+        padding: 17px;
+    }
+
+    .student-info-card,
+    .schedule-summary {
+        padding: 17px;
+    }
+}

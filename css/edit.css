@@ -1,0 +1,508 @@
+/* =====================================
+   RESET DAN DASAR
+===================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6f9;
+    color: #26364a;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* =====================================
+   LAYOUT
+===================================== */
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* =====================================
+   SIDEBAR
+===================================== */
+.sidebar {
+    width: 265px;
+    min-width: 265px;
+    background: #183653;
+    color: #fff;
+    padding: 28px 19px;
+    display: flex;
+    flex-direction: column;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 5px;
+    margin-bottom: 42px;
+}
+
+.brand .logo {
+    width: 45px;
+    height: 45px;
+    border: 1px solid #d5bd91;
+    color: #d5bd91;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, serif;
+    font-size: 27px;
+    flex-shrink: 0;
+}
+
+.brand h2 {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    letter-spacing: 1.2px;
+    margin-bottom: 4px;
+}
+
+.brand p {
+    font-size: 8px;
+    letter-spacing: 1px;
+    color: #c5d0dc;
+}
+
+.sidebar-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: #aab9c8;
+    margin: 0 0 13px 12px;
+}
+
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.menu-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 13px 14px;
+    border-radius: 6px;
+    color: #dce5ed;
+    font-size: 13px;
+    transition: 0.25s;
+}
+
+.menu-link span {
+    width: 19px;
+    text-align: center;
+    font-size: 17px;
+}
+
+.menu-link:hover,
+.menu-link.active {
+    background: #294b69;
+    color: #e5cfaa;
+}
+
+.menu-link.active {
+    border-left: 3px solid #d5bd91;
+    padding-left: 11px;
+    font-weight: 600;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    padding-top: 25px;
+    border-top: 1px solid rgba(255,255,255,0.12);
+}
+
+.logout-link {
+    display: block;
+    padding: 12px 14px;
+    color: #e0c5b9;
+    font-size: 13px;
+    border-radius: 6px;
+}
+
+.logout-link:hover {
+    background: rgba(255,255,255,0.09);
+    color: #fff;
+}
+
+/* =====================================
+   KONTEN UTAMA
+===================================== */
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 30px 38px 20px;
+}
+
+/* =====================================
+   TOPBAR
+===================================== */
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #e1e6ec;
+    margin-bottom: 30px;
+}
+
+.topbar h2 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: 600;
+    color: #183653;
+    margin-bottom: 5px;
+}
+
+.topbar p {
+    font-size: 12px;
+    color: #7b8794;
+}
+
+.admin-profile {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.profile-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #e9dfce;
+    color: #183653;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.admin-profile strong {
+    display: block;
+    font-size: 12px;
+    color: #26364a;
+    margin-bottom: 3px;
+}
+
+.admin-profile span {
+    display: block;
+    font-size: 11px;
+    color: #8793a0;
+}
+
+/* =====================================
+   JUDUL HALAMAN
+===================================== */
+.page-heading {
+    margin-bottom: 27px;
+}
+
+.eyebrow {
+    color: #a98c5d;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.page-heading h1 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: 600;
+    color: #183653;
+    margin-bottom: 9px;
+}
+
+.page-heading > p:last-child {
+    color: #7b8794;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* =====================================
+   FORM SECTION
+===================================== */
+.form-section {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.form-card {
+    background: #fff;
+    border: 1px solid #e8edf2;
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 3px 12px rgba(30,50,70,0.035);
+}
+
+/* JUDUL FORM */
+.form-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-bottom: 22px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #edf0f3;
+}
+
+.form-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 8px;
+    background: #f2ecdf;
+    color: #9b8053;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.form-heading h2 {
+    font-family: Georgia, serif;
+    color: #183653;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.form-heading p {
+    font-size: 12px;
+    color: #8793a0;
+}
+
+/* =====================================
+   INPUT FORM
+===================================== */
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #35485c;
+    margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    height: 45px;
+    padding: 0 13px;
+    border: 1px solid #dce3e9;
+    border-radius: 5px;
+    outline: none;
+    background: #fff;
+    color: #26364a;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #8ca5bc;
+    box-shadow: 0 0 0 3px rgba(36,85,138,0.08);
+}
+
+.form-group input[readonly] {
+    background: #f4f6f8;
+    color: #8793a0;
+    cursor: not-allowed;
+}
+
+.form-group small {
+    display: block;
+    margin-top: 7px;
+    font-size: 11px;
+    color: #929eaa;
+}
+
+/* =====================================
+   NOTIFIKASI ERROR
+===================================== */
+.message {
+    padding: 13px 15px;
+    border-radius: 6px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.message.error {
+    background: #fbecec;
+    color: #a43d3d;
+    border: 1px solid #efcccc;
+}
+
+/* =====================================
+   TOMBOL FORM
+===================================== */
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #edf0f3;
+}
+
+.btn-cancel,
+.btn-save {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    padding: 0 21px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.btn-cancel {
+    background: #edf1f5;
+    color: #536477;
+}
+
+.btn-cancel:hover {
+    background: #dfe5eb;
+}
+
+.btn-save {
+    border: none;
+    background: #183653;
+    color: #fff;
+}
+
+.btn-save:hover {
+    background: #24558a;
+    box-shadow: 0 4px 10px rgba(24,54,83,0.15);
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+.dashboard-footer {
+    margin-top: 35px;
+    padding: 20px 0 5px;
+    border-top: 1px solid #e1e6ec;
+    text-align: center;
+    color: #98a2ad;
+    font-size: 11px;
+}
+
+/* =====================================
+   RESPONSIVE TABLET
+===================================== */
+@media (max-width: 1000px) {
+    .sidebar {
+        width: 230px;
+        min-width: 230px;
+    }
+
+    .main-content {
+        padding: 27px 25px 20px;
+    }
+
+    .form-card {
+        padding: 25px;
+    }
+}
+
+/* =====================================
+   RESPONSIVE MOBILE
+===================================== */
+@media (max-width: 700px) {
+    .dashboard-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 100%;
+        padding: 18px 16px;
+    }
+
+    .brand {
+        margin-bottom: 22px;
+    }
+
+    .sidebar-menu {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    .menu-link {
+        padding: 10px 11px;
+        font-size: 11px;
+    }
+
+    .sidebar-bottom {
+        margin-top: 15px;
+        padding-top: 12px;
+    }
+
+    .main-content {
+        padding: 22px 16px;
+    }
+
+    .topbar {
+        align-items: flex-start;
+    }
+
+    .page-heading h1 {
+        font-size: 25px;
+    }
+
+    .form-section {
+        max-width: 100%;
+    }
+
+    .form-card {
+        padding: 20px;
+    }
+}
+
+/* =====================================
+   RESPONSIVE HP KECIL
+===================================== */
+@media (max-width: 480px) {
+    .topbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .admin-profile {
+        align-self: flex-start;
+    }
+
+    .page-heading h1 {
+        font-size: 23px;
+    }
+
+    .form-heading h2 {
+        font-size: 18px;
+    }
+
+    .form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .btn-cancel,
+    .btn-save {
+        width: 100%;
+    }
+}
