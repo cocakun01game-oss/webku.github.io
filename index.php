@@ -106,8 +106,7 @@ include 'config.php';   // ini sudah include koneksi.php di dalamnya
         </div>
 
         <div class="about-image">
-            <img src="image/pendidikan.jpg"
-                 alt="Pendampingan belajar siswa">
+            <img src="image/Pendidikan.jpg" alt="Pendampingan belajar siswa">
         </div>
 
     </div>

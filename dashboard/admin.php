@@ -146,31 +146,31 @@ $total_jadwal = $data_jadwal['total'];
 
             <div class="management-grid">
 
-                <a href="admin/data_siswa.php" class="management-card">
+                <a href="../admin/data_siswa.php" class="management-card">
                     <span>♙</span>
                     <h3>Data Siswa</h3>
                     <p>Kelola informasi siswa yang terdaftar.</p>
                 </a>
 
-                <a href="admin/jadwal.php" class="management-card">
+                <a href="../admin/jadwal.php" class="management-card">
                     <span>▣</span>
                     <h3>Jadwal Belajar</h3>
                     <p>Atur jadwal belajar yang berlaku untuk siswa.</p>
                 </a>
 
-                <a href="admin/kehadiran.php" class="management-card">
+                <a href="../admin/kehadiran.php" class="management-card">
                     <span>✓</span>
                     <h3>Kehadiran</h3>
                     <p>Kelola catatan kehadiran siswa.</p>
                 </a>
 
-                <a href="admin/nilai.php" class="management-card">
+                <a href="../admin/nilai.php" class="management-card">
                     <span>▤</span>
                     <h3>Data Nilai</h3>
                     <p>Kelola hasil penilaian belajar siswa.</p>
                 </a>
 
-                <a href="admin/laporan.php" class="management-card">
+                <a href="../admin/laporan.php" class="management-card">
                     <span>▧</span>
                     <h3>Laporan</h3>
                     <p>Kelola laporan perkembangan belajar.</p>
